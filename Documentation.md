@@ -1,5 +1,3 @@
-<h1 align="center">Documentation</h1>
-
 Welcome to the documentation, here you will find all the support regarding the technical side of this repository.
 
 ## Folder Structure
