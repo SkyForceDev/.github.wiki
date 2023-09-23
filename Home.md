@@ -2,7 +2,7 @@ Welcome to the documentation, here you will find all the support regarding the t
 
 ## Folder Structure
 
-This is the main structure of the [Monorepo](https://github.com/Skyforce-Development/SkyForceDeveloper):
+This is the main structure of the [Monorepo](https://github.com/Skyforce-Development/Manager):
 ```
 Manager/
 ├── apps/
