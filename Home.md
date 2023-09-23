@@ -1,8 +1,10 @@
-Welcome to the documentation, here you will find all the support regarding the technical side of this repository.
+**Benvenuto** nella **documentazione** dei **developer**, qui troverai una **guida tecnica** su come sono strutturati i nostri progetti e sulle **competenze necessarie** per lavorare con **noi**.
+
+> PS: Se non sei un developer e non sei interessato a informazioni tecniche non seguire questa guida.
 
 ## Folder Structure
 
-This is the main structure of the [Monorepo](https://github.com/Skyforce-Development/Manager):
+Questa è la struttura principale della [Monorepo](https://github.com/Skyforce-Development/Manager):
 ```
 Manager/
 ├── apps/
