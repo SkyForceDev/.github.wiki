@@ -8,6 +8,9 @@ Ecco le tecnologie usate da noi:
 - Javascript (nodejs) *
 - Typescript *
 - Mongoose (mongodb) *
+- GitHub *
+- Git
+- Ubuntu (linux)
 - Eslint
 - Bot
   - Discord.js *
