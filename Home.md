@@ -4,7 +4,7 @@ Welcome to the documentation, here you will find all the support regarding the t
 
 This is the main structure of the [Monorepo](https://github.com/Skyforce-Development/SkyForceDeveloper):
 ```
-SkyForceDeveloper/
+Manager/
 ├── apps/
 │   ├── activity
 │   ├── security
