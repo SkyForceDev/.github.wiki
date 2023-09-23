@@ -23,7 +23,7 @@ Ecco le tecnologie usate da noi:
 
 > Le tecnologie contrassegnate con un * sono **richieste** per far parte del team, se vuoi lavorare **solo** al bot, **non** è necessario conoscere anche le tecnologie per il **web** e **viceversa**.
 
-## Folder Structure
+## Scheletro
 
 Questa è la **struttura principale** della [Monorepo](https://github.com/Skyforce-Development/Manager):
 ```
