@@ -13,6 +13,7 @@ Manager/
 ├── packages/
 │   ├── ai
 │   ├── core
+│   ├── api
 │   └── types
 ├── .eslintrc.json
 ├── .gitignore
