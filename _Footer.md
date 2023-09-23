@@ -1,5 +1,5 @@
 <div align="center">
 
-SkyForce Inc. ‎  - ‎  Copyright 2023
+SkyForce Inc. - All rights reserved.
 
 </div>
