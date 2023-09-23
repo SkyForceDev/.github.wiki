@@ -11,7 +11,6 @@ Manager/
 │   ├── streaming
 │   └── unity
 ├── packages/
-│   ├── ai
 │   ├── core
 │   ├── api
 │   └── types
