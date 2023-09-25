@@ -74,7 +74,7 @@ Ottieni e modifica un utente:
 ```ts
 const user = await _users.findOne({ id: member.id });
 /* {
-  "name": "Raffreddat0",
+  "username": "Raffreddat0",
   "id": "604361800938684431",
   "created": 1564161481843,
   "coins": 10,
