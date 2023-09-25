@@ -100,3 +100,12 @@ const user = new User({
 
 await user.save(); // Salva il nuovo utente sul database
 ```
+
+## Langs
+
+Qui sono presenti tutte le traduzioni dei vari bot nel formato `/unity/italian/...`.
+Tutte i messaggi/embed sono fatti in json.
+
+## Types
+
+In questo pacchetto sono presenti tutti i types del bot, compresi schemi e client, puoi crearne uno seguendo questo esempio:
