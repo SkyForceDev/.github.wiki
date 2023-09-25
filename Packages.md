@@ -87,7 +87,7 @@ await user.save(); // Salva le modifiche sul database
 
 Aggiorna un utente:
 ```ts
-await _users.updateOne({ id: member.id }, { $set: { coins: true } });
+await _users.updateOne({ id: member.id }, { $set: { coins: 15 } });
 ```
 
 Aggiungi un utente al database:
